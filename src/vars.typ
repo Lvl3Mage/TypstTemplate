@@ -1,7 +1,7 @@
 #let background = rgb("#fff8f3")
 #let textColor = rgb(61, 61, 61)
 
-#let textFont = "Overpass"
+#let textFont = "Google Sans Code"
 #let altFont = "Cascadia Mono"
 
 #let author = "Karl Kalantarov"
