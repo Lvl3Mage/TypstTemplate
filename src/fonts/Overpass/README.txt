@@ -1,30 +1,36 @@
-Cascadia Mono Variable Font
-===========================
+Overpass Variable Font
+======================
 
-This download contains Cascadia Mono as both variable fonts and static fonts.
+This download contains Overpass as both variable fonts and static fonts.
 
-Cascadia Mono is a variable font with this axis:
+Overpass is a variable font with this axis:
   wght
 
 This means all the styles are contained in these files:
-  CascadiaMono-VariableFont_wght.ttf
-  CascadiaMono-Italic-VariableFont_wght.ttf
+  Overpass-VariableFont_wght.ttf
+  Overpass-Italic-VariableFont_wght.ttf
 
 If your app fully supports variable fonts, you can now pick intermediate styles
 that aren’t available as static fonts. Not all apps support variable fonts, and
-in those cases you can use the static font files for Cascadia Mono:
-  static/CascadiaMono-ExtraLight.ttf
-  static/CascadiaMono-Light.ttf
-  static/CascadiaMono-Regular.ttf
-  static/CascadiaMono-Medium.ttf
-  static/CascadiaMono-SemiBold.ttf
-  static/CascadiaMono-Bold.ttf
-  static/CascadiaMono-ExtraLightItalic.ttf
-  static/CascadiaMono-LightItalic.ttf
-  static/CascadiaMono-Italic.ttf
-  static/CascadiaMono-MediumItalic.ttf
-  static/CascadiaMono-SemiBoldItalic.ttf
-  static/CascadiaMono-BoldItalic.ttf
+in those cases you can use the static font files for Overpass:
+  static/Overpass-Thin.ttf
+  static/Overpass-ExtraLight.ttf
+  static/Overpass-Light.ttf
+  static/Overpass-Regular.ttf
+  static/Overpass-Medium.ttf
+  static/Overpass-SemiBold.ttf
+  static/Overpass-Bold.ttf
+  static/Overpass-ExtraBold.ttf
+  static/Overpass-Black.ttf
+  static/Overpass-ThinItalic.ttf
+  static/Overpass-ExtraLightItalic.ttf
+  static/Overpass-LightItalic.ttf
+  static/Overpass-Italic.ttf
+  static/Overpass-MediumItalic.ttf
+  static/Overpass-SemiBoldItalic.ttf
+  static/Overpass-BoldItalic.ttf
+  static/Overpass-ExtraBoldItalic.ttf
+  static/Overpass-BlackItalic.ttf
 
 Get started
 -----------
